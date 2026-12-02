@@ -5,12 +5,12 @@
     <title>The Prototype</title>
     <link>https://cdn.jsdelivr.net/gh/KeiphCodes/the-prototype-feed@main/feed.xml</link>
     <language>en-us</language>
-    <description><![CDATA[Every week, The Prototype takes you inside the tech being built right now — the breakthroughs, the wild experiments, and the quiet revolutions that will shape the next decade. No hype, no jargon walls, just the amazing stuff explained straight. The future is already under construction. Come watch it get built.]]></description>
-    <managingEditor>Ivyindustrieswork@gmail.com (Alden Isaac)</managingEditor>
-    <itunes:author>Alden Isaac</itunes:author>
-    <itunes:summary><![CDATA[Every week, The Prototype takes you inside the tech being built right now — the breakthroughs, the wild experiments, and the quiet revolutions that will shape the next decade. No hype, no jargon walls, just the amazing stuff explained straight. The future is already under construction. Come watch it get built.]]></itunes:summary>
+    <description><![CDATA[Every episode of The Prototype tells the true story behind an invention you use every day: the burr that became Velcro, the weak glue that became the Post-it Note, the fingers dragged through beach sand that became the barcode. Hosted by Marcus Reed, it is the story of how ordinary things got invented, and the extraordinary people who built them.]]></description>
+    <managingEditor>Ivyindustrieswork@gmail.com (Marcus Reed)</managingEditor>
+    <itunes:author>Marcus Reed</itunes:author>
+    <itunes:summary><![CDATA[Every episode of The Prototype tells the true story behind an invention you use every day: the burr that became Velcro, the weak glue that became the Post-it Note, the fingers dragged through beach sand that became the barcode. Hosted by Marcus Reed, it is the story of how ordinary things got invented, and the extraordinary people who built them.]]></itunes:summary>
     <itunes:owner>
-      <itunes:name>Alden Isaac</itunes:name>
+      <itunes:name>Marcus Reed</itunes:name>
       <itunes:email>Ivyindustrieswork@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:image href="https://cdn.jsdelivr.net/gh/KeiphCodes/the-prototype-feed@main/art.jpg" />
